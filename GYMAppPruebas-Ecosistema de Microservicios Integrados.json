@@ -1,0 +1,1909 @@
+{
+  "info": {
+    "_postman_id": "125a32d3-e599-4348-a26a-831b59f5b9dc",
+    "name": "My Collection",
+    "description": "### Welcome to Postman! This is your first collection. \n\nCollections are your starting point for building and testing APIs. You can use this one to:\n\n• Group related requests\n• Test your API in real-world scenarios\n• Document and share your requests\n\nUpdate the name and overview whenever you’re ready to make it yours.\n\n[Learn more about Postman Collections.](https://learning.postman.com/docs/collections/collections-overview/)",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "53465978",
+    "_collection_link": "https://go.postman.co/collection/53465978-125a32d3-e599-4348-a26a-831b59f5b9dc?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "\"1. MS-Miembros\"",
+      "item": [
+        {
+          "name": "Borrado",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8083/api/miembros/1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8083",
+              "path": [
+                "api",
+                "miembros",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Buscar Por Id",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8083/api/miembros/1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8083",
+              "path": [
+                "api",
+                "miembros",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Listar",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8083/api/miembros",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8083",
+              "path": [
+                "api",
+                "miembros"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Correo repetido",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"nombre\": \"Constanza\",\r\n  \"apellido\": \"Cerda\",\r\n  \"email\": \"c.cerda@alumnos.duoc.cl\",\r\n  \"telefono\": \"+56911223344\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8083/api/miembros",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8083",
+              "path": [
+                "api",
+                "miembros"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Error de Validación",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"nombre\": \"\", \r\n  \"apellido\": \"Cerda\",\r\n  \"email\": \"correo-invalido-sin-arroba\",\r\n  \"telefono\": \"+56911223344\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8083/api/miembros",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8083",
+              "path": [
+                "api",
+                "miembros"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Error Actualizar Miembro Inactivo",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"nombre\": \"Constanza Modificada\",\r\n  \"apellido\": \"Cerda\",\r\n  \"email\": \"c.cerda@alumnos.duoc.cl\",\r\n  \"telefono\": \"+56911223344\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8083/api/miembros/1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8083",
+              "path": [
+                "api",
+                "miembros",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "\"2. MS-Nutricion\"",
+      "item": [
+        {
+          "name": "Bloquear Email Duplicado en PUT",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"nombre\": \"Santiago\",\r\n  \"apellido\": \"Mendoza\",\r\n  \"email\": \"c.cerda@alumnos.duoc.cl\", \r\n  \"telefono\": \"+56988887777\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8083/api/miembros/2",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8083",
+              "path": [
+                "api",
+                "miembros",
+                "2"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Consultar",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"miembroId\": 1,\r\n  \"nutricionistaId\": 10,\r\n  \"fechaInicio\": \"2026-05-16\",\r\n  \"objetivo\": \"Déficit calórico e hipertrofia\",\r\n  \"caloriasDiarias\": 2100,\r\n  \"detalleMenu\": \"Desayuno: Omelette de espinacas y avena. Almuerzo: Pechuga de pollo con quinoa y ensalada. Cena: Salmón con verduras al vapor.\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8086/api/nutricion/miembro/1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8086",
+              "path": [
+                "api",
+                "nutricion",
+                "miembro",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Verificar eliminacion",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8086/api/nutricion/1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8086",
+              "path": [
+                "api",
+                "nutricion",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Ver Plan",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8086/api/nutricion/2",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8086",
+              "path": [
+                "api",
+                "nutricion",
+                "2"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Eliminar",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8086/api/nutricion/1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8086",
+              "path": [
+                "api",
+                "nutricion",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Actualizar",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"nombre\": \"Constanza\",\r\n  \"apellido\": \"Cerda\",\r\n  \"email\": \"c.cerda@alumnos.duoc.cl\",\r\n  \"telefono\": \"+56999998888\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8083/api/miembros/4",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8083",
+              "path": [
+                "api",
+                "miembros",
+                "4"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Listar",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8086/api/nutricion",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8086",
+              "path": [
+                "api",
+                "nutricion"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Error Formato Fecha",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"miembroId\": 1,\r\n  \"nutricionistaId\": 201,\r\n  \"fechaInicio\": \"16-05-2026\", \r\n  \"objetivo\": \"Definición\",\r\n  \"caloriasDiarias\": 2000,\r\n  \"detalleMenu\": \"Menú de prueba.\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8086/api/nutricion",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8086",
+              "path": [
+                "api",
+                "nutricion"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "\"3. MS-Rutinas\"",
+      "item": [
+        {
+          "name": "Listar Rutinas",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8087/api/rutinas/miembro/1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8087",
+              "path": [
+                "api",
+                "rutinas",
+                "miembro",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Nueva Rutina",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"miembroId\": 2,\r\n  \"entrenadorId\": 102,\r\n  \"nombre\": \"Progresión: Fuerza Funcional\",\r\n  \"nivel\": \"INTERMEDIO\",\r\n  \"fechaAsignacion\": \"2026-06-25\",\r\n  \"duracionSemanas\": 4,\r\n  \"detalleEjercicios\": \"Kettlebell swings 4x15, Turkish Get-Ups 3x5 por lado, Box Jumps 3x10.\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8087/api/rutinas",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8087",
+              "path": [
+                "api",
+                "rutinas"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Error Transferir Rutina",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"miembroId\": 1, \r\n  \"entrenadorId\": 102,\r\n  \"nombre\": \"Acondicionamiento y Quema de Grasa\",\r\n  \"nivel\": \"PRINCIPIANTE\",\r\n  \"fechaAsignacion\": \"2026-05-16\",\r\n  \"duracionSemanas\": 6,\r\n  \"detalleEjercicios\": \"Alteración maliciosa.\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8087/api/rutinas/2",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8087",
+              "path": [
+                "api",
+                "rutinas",
+                "2"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Miembro Inexistente",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"miembroId\": 888,\r\n  \"entrenadorId\": 102,\r\n  \"nombre\": \"Acondicionamiento y Quema de Grasa\",\r\n  \"nivel\": \"PRINCIPIANTE\",\r\n  \"fechaAsignacion\": \"2026-05-16\",\r\n  \"duracionSemanas\": 6,\r\n  \"detalleEjercicios\": \"Alteración maliciosa.\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8087/api/rutinas",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8087",
+              "path": [
+                "api",
+                "rutinas"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Eliminar Rutina",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8087/api/rutinas/1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8087",
+              "path": [
+                "api",
+                "rutinas",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "\"4. MS-Suscripciones\"",
+      "item": [
+        {
+          "name": "Error Doble Suscripción",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"miembroId\": 1,\r\n  \"tipoPlan\": \"MENSUAL\",\r\n  \"precio\": 29990.0\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8084/api/suscripciones",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8084",
+              "path": [
+                "api",
+                "suscripciones"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Listar Todas",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8084/api/suscripciones",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8084",
+              "path": [
+                "api",
+                "suscripciones"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Renovar Suscripción Vencida",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"miembroId\": 3,\r\n  \"tipoPlan\": \"ANUAL\",\r\n  \"precio\": 250000.0\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8084/api/suscripciones",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8084",
+              "path": [
+                "api",
+                "suscripciones"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Cancelar Suscripción",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8084/api/suscripciones/2",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8084",
+              "path": [
+                "api",
+                "suscripciones",
+                "2"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Error Miembro Inexistente",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"miembroId\": 999,\r\n  \"tipoPlan\": \"MENSUAL\",\r\n  \"precio\": 29990.0\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8084/api/suscripciones",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8084",
+              "path": [
+                "api",
+                "suscripciones"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Error Plan Inexistente",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"miembroId\": 3,\r\n  \"tipoPlan\": \"SEMESTRAL\", \r\n  \"precio\": 150000.0\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8084/api/suscripciones",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8084",
+              "path": [
+                "api",
+                "suscripciones"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Suscripciones Cliente",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8084/api/suscripciones/miembro/3",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8084",
+              "path": [
+                "api",
+                "suscripciones",
+                "miembro",
+                "3"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "\"5. MS-Evaluacion",
+      "item": [
+        {
+          "name": "Crear Evaluación",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"miembroId\": 1,\r\n  \"evaluadorId\": 201,\r\n  \"fechaEvaluacion\": \"2026-05-16\",\r\n  \"peso\": 76.0,\r\n  \"porcentajeGrasa\": 15.8,\r\n  \"masaMuscular\": 37.2,\r\n  \"observaciones\": \"Tercera evaluación. Excelente progreso hacia hipertrofia, listo para cambiar rutina.\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8085/api/evaluaciones",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8085",
+              "path": [
+                "api",
+                "evaluaciones"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Miembro",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8085/api/evaluaciones/miembro/1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8085",
+              "path": [
+                "api",
+                "evaluaciones",
+                "miembro",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Error Sin Suscripción",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"miembroId\": 4,\r\n  \"evaluadorId\": 201,\r\n  \"fechaEvaluacion\": \"2026-04-16\",\r\n  \"peso\": 80.0,\r\n  \"porcentajeGrasa\": 20.0,\r\n  \"masaMuscular\": 30.0,\r\n  \"observaciones\": \"Intento de evaluación a cliente moroso.\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8085/api/evaluaciones",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8085",
+              "path": [
+                "api",
+                "evaluaciones"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Inconsistencia Evaluacion",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"miembroId\": 2, \r\n  \"evaluadorId\": 201,\r\n  \"fechaEvaluacion\": \"2026-04-15\",\r\n  \"peso\": 78.5,\r\n  \"porcentajeGrasa\": 18.2,\r\n  \"masaMuscular\": 35.4,\r\n  \"observaciones\": \"Intento de corromper la ficha.\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8085/api/evaluaciones/1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8085",
+              "path": [
+                "api",
+                "evaluaciones",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Error Miembro Inexistente",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"miembroId\": 8888,\r\n  \"evaluadorId\": 201,\r\n  \"fechaEvaluacion\": \"2026-03-16\",\r\n  \"peso\": 70.0,\r\n  \"porcentajeGrasa\": 15.0,\r\n  \"masaMuscular\": 35.0,\r\n  \"observaciones\": \"Prueba.\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8085/api/evaluaciones",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8085",
+              "path": [
+                "api",
+                "evaluaciones"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Listar Todas",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8085/api/evaluaciones",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8085",
+              "path": [
+                "api",
+                "evaluaciones"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "\"6. MS-Clases\"",
+      "item": [
+        {
+          "name": "Obtener Clase",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"miembroId\": 1,\r\n  \"claseId\": 1\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8082/api/clases/2",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8082",
+              "path": [
+                "api",
+                "clases",
+                "2"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Listar Clases",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"nombre\": \"CrossFit FullPower\",\r\n  \"disciplina\": \"CrossFit\",\r\n  \"capacidad\": 10,\r\n  \"entrenadorId\": 1\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8082/api/clases",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8082",
+              "path": [
+                "api",
+                "clases"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Obtener Entrenador",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8082/api/clases/entrenador/1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8082",
+              "path": [
+                "api",
+                "clases",
+                "entrenador",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Error por Nombre Duplicado",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"nombre\": \"Yoga Relax PM\",\r\n  \"disciplina\": \"Yoga\",\r\n  \"capacidad\": 10,\r\n  \"entrenadorId\": 2\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8082/api/clases",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8082",
+              "path": [
+                "api",
+                "clases"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Crear Entrenador",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"nombre\": \"Funcional HIIT Extremo\",\r\n  \"disciplina\": \"Funcional\",\r\n  \"capacidad\": 12,\r\n  \"entrenadorId\": 1\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8082/api/clases",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8082",
+              "path": [
+                "api",
+                "clases"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Reservar Cupo",
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"miembroId\": 1,\r\n  \"claseId\": 1\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8082/api/clases/1/reservar",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8082",
+              "path": [
+                "api",
+                "clases",
+                "1",
+                "reservar"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Actualizar Clase",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"nombre\": \"Yoga Relax Pro PM\",\r\n  \"disciplina\": \"Yoga\",\r\n  \"capacidad\": 25,\r\n  \"entrenadorId\": 2\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8082/api/clases/2",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8082",
+              "path": [
+                "api",
+                "clases",
+                "2"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Eliminar Clase",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "\"7. MS-Entrenadores\"",
+      "item": [
+        {
+          "name": "Listar Todos los Entrenadores",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8081/api/entrenadores",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8081",
+              "path": [
+                "api",
+                "entrenadores"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Obtener Entrenador por ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8081/api/entrenadores/1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8081",
+              "path": [
+                "api",
+                "entrenadores",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Crear Entrenador",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"nombre\": \"Santiago Mendoza\",\r\n  \"especialidad\": \"Spinning & HIIT\",\r\n  \"email\": \"santiago.m@gymsync.cl\",\r\n  \"telefono\": \"+56955556666\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8081/api/entrenadores",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8081",
+              "path": [
+                "api",
+                "entrenadores"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Error por Correo Duplicado",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"nombre\": \"Constanza Cerda\",\r\n  \"especialidad\": \"Pilates\",\r\n  \"email\": \"constanza.c@gymsync.cl\",\r\n  \"telefono\": \"+56911112222\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8081/api/entrenadores",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8081",
+              "path": [
+                "api",
+                "entrenadores"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Error al Buscar ID Inexistente",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8081/api/entrenadores/999",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8081",
+              "path": [
+                "api",
+                "entrenadores",
+                "999"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Error por Clases Activas",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8081/api/entrenadores/1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8081",
+              "path": [
+                "api",
+                "entrenadores",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Eliminar Entrenador",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8081/api/entrenadores/3",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8081",
+              "path": [
+                "api",
+                "entrenadores",
+                "3"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "\"8. MS-Tienda\"",
+      "item": [
+        {
+          "name": "Listar Productos Disponibles",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8088/api/tienda/productos",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8088",
+              "path": [
+                "api",
+                "tienda",
+                "productos"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Procesar Compra Exitosa",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"productoId\": 1,\r\n  \"miembroId\": 1,\r\n  \"cantidad\": 2\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8088/api/tienda/checkout",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8088",
+              "path": [
+                "api",
+                "tienda",
+                "checkout"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Consultar Miembro Historial",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8088/api/tienda/historial/1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8088",
+              "path": [
+                "api",
+                "tienda",
+                "historial",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Error por Stock Insuficiente",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"productoId\": 1,\r\n  \"miembroId\": 1,\r\n  \"cantidad\": 50\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8088/api/tienda/checkout",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8088",
+              "path": [
+                "api",
+                "tienda",
+                "checkout"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Error por Miembro Inexistente",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"productoId\": 1,\r\n  \"miembroId\": 999,\r\n  \"cantidad\": 1\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8088/api/tienda/checkout",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8088",
+              "path": [
+                "api",
+                "tienda",
+                "checkout"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Error por Producto Inexistente",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"productoId\": 888,\r\n  \"miembroId\": 1,\r\n  \"cantidad\": 1\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8088/api/tienda/checkout",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8088",
+              "path": [
+                "api",
+                "tienda",
+                "checkout"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Reponer Stock",
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8088/api/tienda/productos/2/stock?cantidad=10",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8088",
+              "path": [
+                "api",
+                "tienda",
+                "productos",
+                "2",
+                "stock"
+              ],
+              "query": [
+                {
+                  "key": "cantidad",
+                  "value": "10"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Eliminar Producto",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8088/api/tienda/productos/1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8088",
+              "path": [
+                "api",
+                "tienda",
+                "productos",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Crear Producto",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"nombre\": \"Creatina Monohidratada\",\r\n  \"descripcion\": \"Creatina micronizada pura 300g\",\r\n  \"precio\": 24990.00,\r\n  \"stock\": 40,\r\n  \"categoria\": \"SUPLEMENTOS\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8088/api/tienda/productos",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8088",
+              "path": [
+                "api",
+                "tienda",
+                "productos"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "\"9. MS-Gamificacion\"",
+      "item": [
+        {
+          "name": "Registrar Evento Compra",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"miembroId\": 1,\r\n  \"accion\": \"COMPRA_TIENDA\",\r\n  \"puntosBase\": 100\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8089/api/gamificacion/eventos",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8089",
+              "path": [
+                "api",
+                "gamificacion",
+                "eventos"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Forzar Subida de nivel",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"miembroId\": 1,\r\n  \"accion\": \"ASISTENCIA_CLASE\",\r\n  \"puntosBase\": 300\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8089/api/gamificacion/eventos",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8089",
+              "path": [
+                "api",
+                "gamificacion",
+                "eventos"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Obtener Perfil del Miembro",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8089/api/gamificacion/perfil/1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8089",
+              "path": [
+                "api",
+                "gamificacion",
+                "perfil",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Consultar Ranking",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8089/api/gamificacion/ranking",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8089",
+              "path": [
+                "api",
+                "gamificacion",
+                "ranking"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Listar insignias",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8089/api/gamificacion/insignias",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8089",
+              "path": [
+                "api",
+                "gamificacion",
+                "insignias"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Ver Progreso",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": []
+        },
+        {
+          "name": "Ajuste Manual de Puntos",
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8089/api/gamificacion/admin/ajuste-puntos?miembroId=1&cantidad=50",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8089",
+              "path": [
+                "api",
+                "gamificacion",
+                "admin",
+                "ajuste-puntos"
+              ],
+              "query": [
+                {
+                  "key": "miembroId",
+                  "value": "1"
+                },
+                {
+                  "key": "cantidad",
+                  "value": "50"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Error perfil Inexistente",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8089/api/gamificacion/perfil/999",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8089",
+              "path": [
+                "api",
+                "gamificacion",
+                "perfil",
+                "999"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "\"10. MS-Notificaciones\"",
+      "item": [
+        {
+          "name": "Crear Nueva Notificación",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"miembroId\": 1,\r\n  \"titulo\": \"¡Inscripción Exitosa!\",\r\n  \"mensaje\": \"Tu cupo para la clase de CrossFit de las 19:00 hrs está asegurado.\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8091/api/notificaciones",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8091",
+              "path": [
+                "api",
+                "notificaciones"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Consultar Bandeja de No Leídas",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8091/api/notificaciones/miembro/1/no-leidas",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8091",
+              "path": [
+                "api",
+                "notificaciones",
+                "miembro",
+                "1",
+                "no-leidas"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Contar Notificaciones Pendientes",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": []
+        },
+        {
+          "name": "Marcar Todas como Leídas",
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8091/api/notificaciones/miembro/1/leer-todas",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8091",
+              "path": [
+                "api",
+                "notificaciones",
+                "miembro",
+                "1",
+                "leer-todas"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Historial Completo por Miembro",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8091/api/notificaciones/miembro/1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8091",
+              "path": [
+                "api",
+                "notificaciones",
+                "miembro",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Error por Destinatario Inexistente",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"miembroId\": 999,\r\n  \"titulo\": \"Intento de Alerta\",\r\n  \"mensaje\": \"Este mensaje no debería guardarse.\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8091/api/notificaciones",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8091",
+              "path": [
+                "api",
+                "notificaciones"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Get data",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Status code is 200\", function () {",
+              "    pm.response.to.have.status(200);",
+              "});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "postman-echo.com/get",
+          "host": [
+            "postman-echo",
+            "com"
+          ],
+          "path": [
+            "get"
+          ]
+        },
+        "description": "This is a GET request and it is used to \"get\" data from an endpoint. There is no request body for a GET request, but you can use query parameters to help specify the resource you want data on (e.g., in this request, we have `id=1`).\n\nA successful GET response will have a `200 OK` status, and should include some kind of response body - for example, HTML web content or JSON data."
+      },
+      "response": []
+    },
+    {
+      "name": "Post data",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Successful POST request\", function () {",
+              "    pm.expect(pm.response.code).to.be.oneOf([200, 201]);",
+              "});",
+              ""
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t\"name\": \"Add your name in the body\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "postman-echo.com/post",
+          "host": [
+            "postman-echo",
+            "com"
+          ],
+          "path": [
+            "post"
+          ]
+        },
+        "description": "This is a POST request, submitting data to an API via the request body. This request submits JSON data, and the data is reflected in the response.\n\nA successful POST request typically returns a `200 OK` or `201 Created` response code."
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    }
+  ]
+}
